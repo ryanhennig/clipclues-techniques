@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "techniques": [
+    {
+      "id": "pen-motion-replay",
+      "title": "Pen motion replay",
+      "summary": "Calibrate a visible tip or proxy and replay original footage beside time-aligned, explicitly labeled contact marks.",
+      "tags": [
+        "video",
+        "tracking",
+        "manual-calibration",
+        "replay"
+      ],
+      "version": "1.0.0",
+      "instructions": "techniques/pen-motion-replay/INSTRUCTIONS.md",
+      "artifacts": {
+        "cli": "techniques/pen-motion-replay/replay.py",
+        "dependencies": "techniques/pen-motion-replay/requirements.txt",
+        "tests": "techniques/pen-motion-replay/tests/test_replay.py",
+        "guide": "techniques/pen-motion-replay/README.md",
+        "preview": "techniques/pen-motion-replay/preview.gif"
+      }
+    }
+  ]
+}

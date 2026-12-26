@@ -18,7 +18,9 @@
         "dependencies": "techniques/pen-motion-replay/requirements.txt",
         "tests": "techniques/pen-motion-replay/tests/test_replay.py",
         "guide": "techniques/pen-motion-replay/README.md",
-        "preview": "techniques/pen-motion-replay/preview.gif"
+        "preview": "techniques/pen-motion-replay/preview.gif",
+        "precision": "techniques/pen-motion-replay/precision.py",
+        "precision_tests": "techniques/pen-motion-replay/tests/test_precision.py"
       }
     }
   ]

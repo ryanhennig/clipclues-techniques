@@ -49,6 +49,8 @@ smooth each accepted stroke separately -> export CSV. Freeze before interpretati
 
 Timing and multiple motion clusters do not prove letters. Long diagonal travel can be an artifact of fixed shaft length under changing tilt. Escalate measurement precision or retain ambiguity. Do not substitute guesses.
 
+The optional `precision.py` artifact implements rotated gray template matching with a tip anchor, quadratic peak localization, robust temporal-median shaft-profile alignment and parameterized page registration. Use the worked guide example to supply measured page calibration and manually accepted profile frames. It leaves weak detections missing and makes no contact or hidden-tip truth claim. Its synthetic tests establish spatial behavior under controlled transforms. Real geometry still requires visible validation.
+
 ## 4. Render without looking ahead
 
 Use a local renderer that preserves exact integer source PTS multiplied by stream time base and uses rational output ticks internally. Rounded decimal CSV compatibility must not delay native-rate frames. Record whether the last-frame duration is measured or inferred. At each output time, display only the latest source frame at or before that time and accumulate only marks already reached. Process all intermediate source frames, even if shorter than an output tick. Never connect across lift, missing data, or changed stroke identifiers. Render isolated dots. Keep original footage and marks in separate legible panels with elapsed time, displayed source PTS, state and a contrasting cursor. A cursor during lift is not ink. Export a clean image without labels/cursor and an inspectable per-frame numeric CSV. Exclude original audio unless a separately validated audio sync method is explicitly provided.
